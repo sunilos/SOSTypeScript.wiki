@@ -1,4 +1,4 @@
-## Define a variable and display at condole
+## Define a variable and display at console
 let name = "Ram"; 
 console.log(name);
 
@@ -11,15 +11,16 @@ console.log(name);
 1. let lname:string =  "How are You?"; //String
 
 ## Define constant
-const VAR = 10;
-console.log("Value is: " +VAR);  
+
+* const VAR = 10;
+* console.log("Value is: " +VAR);  
 
 ## Arrays and Tuples
 
-let arr:number[];   
-arr = [1, 2, 3, 4];   
-console.log(arr[0]);
-console.log(arr[1]);
+* let arr:number[];   
+* arr = [1, 2, 3, 4];   
+* console.log(arr[0]);
+* console.log(arr[1]);
  
 
 
