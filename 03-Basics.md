@@ -1,7 +1,6 @@
 ## Define a variable and display at condole
-
-1. let name = "Ram"; 
-1. console.log(name);
+let name = "Ram"; 
+console.log(name);
 
 ## Define data types 
 1. let first:number = 123; // number 
@@ -12,12 +11,15 @@
 1. let lname:string =  "How are You?"; //String
 
 ## Define constant
-1. const VAR = 10;  
-1. console.log("Value is: " +VAR);  
+const VAR = 10;
+console.log("Value is: " +VAR);  
 
 ## Arrays and Tuples
+
 let arr:number[];   
 arr = [1, 2, 3, 4];   
 console.log(arr[0]);
 console.log(arr[1]);
  
+
+
