@@ -1,6 +1,6 @@
 # Create your first Typescript Program
 
-##Create Program Hello.ts
+## Create Program Hello.ts
 
 Let's see how you can make and run your first Typescript program using Notepad and command prompt:
 
