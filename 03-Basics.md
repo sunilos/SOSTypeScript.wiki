@@ -17,10 +17,20 @@ console.log(name);
 
 ## Arrays and Tuples
 
-* let arr:number[];   
+### Arrays
+* let arr:number[];   // 
 * arr = [1, 2, 3, 4];   
 * console.log(arr[0]);
 * console.log(arr[1]);
- 
+
+### Tuples  
+* let arrTuple = [1, "Ram", 2, "Shyam"];  
+* console.log(arrTuple.length);
+* console.log(arrTuple);  
+* console.log(arrTuple[0]);
+* console.log(arrTuple[1]);
+* console.log(arrTuple.pop()); // Remove an element 
+* arrTuple.push("Python"); // Add an element
+* console.log(arrTuple.length); 
 
 
