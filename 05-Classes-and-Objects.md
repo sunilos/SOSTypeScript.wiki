@@ -19,10 +19,10 @@ constructor(id: number, name:string) {
     }
 
 ## Creating Class Object or instance
-var obj = new ClassName(arguments); # var is the keyword to declare object variable
-#arguments are optional and if provided, should match one of the constructors defined in the class body.
+var obj = new ClassName(arguments); 
 
-#Accessing Variables
+
+# Accessing Variables
 // accessing variables
 console.log(obj.id)
 console.log(obj.name)
