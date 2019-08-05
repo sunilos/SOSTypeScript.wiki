@@ -11,14 +11,14 @@ constructor(id: number, name:string) {
     this.id = id;  
     this.name = name;  
 } 
-# Declaring & defining function inside a class
+## Declaring & defining function inside a class
 
  // defining function
     FunctionName():void{
         console.log("Name : "+this.name+", id : "+this.id)
     }
 
-# Creating Class Object or instance
+## Creating Class Object or instance
 var obj = new ClassName(arguments); # var is the keyword to declare object variable
 #arguments are optional and if provided, should match one of the constructors defined in the class body.
 
