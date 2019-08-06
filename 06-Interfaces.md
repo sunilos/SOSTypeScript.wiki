@@ -24,3 +24,14 @@
    `// variables' declaration  `
            `// methods' declaration  `
  `}`
+
+# Class Interface
+/ defining interface for class  
+interface Person {  
+      `// variables' declaration  `
+      `// methods' declaration  `
+}  
+ 
+`class Employee implements Person {  `    # implementing the interface 
+  `// Methods &  properties`
+    `} `
