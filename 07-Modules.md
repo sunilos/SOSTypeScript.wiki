@@ -1,24 +1,25 @@
 **Note:** When you are using export = to export your module, the import has to use require("file path of module-name") to import it.
-** Creating Class using the export module and name this file as like a test.ts**
+Creating Class using the export module and name this file as like a test.ts**
 
 class ClassName{
- Name: string;
-    constructor(name: string) {
-        this.Name = name;
-    }
-  FunctionName() {
-       return this.Name;
-    } } 
+` Name: string;`
+    `constructor(name: string) {`
+        `this.Name = name;`
+    `}`
+  `FunctionName() {`
+       `return this.Name;`
+    `} } `
 
-export = ClassName;
+`export = ClassName;`
 
-** Creating another file test1.ts in which you import module from previous file test.ts like as and in require function you will pass the file name like as**
+Creating another file test1.ts in which you import module from previous file test.ts like as and in require function you will pass the file name like as
 
-import ClassName = require("./test");
-let a = new className("Ram Kapoor");
-document.write(a.FunctionName())
+`import ClassName = require("./test");`
+`let a = new className("Ram Kapoor");`
+`document.write(a.FunctionName())`
 
 # Module Loader
+
 Modules cannot work on its own, so you need module loader to locate the import dependencies as you have seen in examples shown above. The module loader available is CommonJS for nodejs and Require.js to run in the browser.
 
 ## To compile code using CommonJS module use following command:
@@ -32,28 +33,28 @@ The dependent files will get converted to js file with the above command. Ii wil
 To test it using require.js, you need to create a file called main.js, which has reference to the dependencies.
 The folder structure of Module Files are
 
-12-Modules/
-    employee.js
-    employeedata.js
-    main.js
-    require.js  // **you can get this file from github or npm install requirejs**
-    TestEmployeeData.html
+`12-Modules/`
+    `employee.js`
+    `employeedata.js`
+    `main.js`
+    `require.js  // **you can get this file from github or npm install requirejs**`
+    `TestEmployeeData.html`
 
-Now create main.js  and following code
-define(function (require) {
-    var test = require("./test");  # here you will pass file name 
-    var test1 = require("./test1");  # here you will pass file name 
-});
+Now create `main.js`  and following code
+`define(function (require) {`
+    `var test = require("./test");  # here you will pass file name `
+    `var test1 = require("./test1");  # here you will pass file name `
+`});`
 
 Next is to create an HTML file name as a `test.html` where you want to the output to show in Browser 
 
-<!DOCTYPE html>			
-<html>			
-<head>			
-    <title>Typescript Module Example</title>			
-    <script data-main="main" src="require.js"></script>			
-</head>			
-<body>			
-   		
-</body>			
-</html>
+1. <!DOCTYPE html>			
+1. <html>			
+1. <head>			
+1.     <title>Typescript Module Example</title>			
+1.     <script data-main="main" src="require.js"></script>			
+1. </head>			
+1. <body>			
+1.    		
+1. </body>			
+1. </html>
