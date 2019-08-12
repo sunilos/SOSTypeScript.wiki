@@ -40,6 +40,8 @@ The folder structure of Module Files are
     `require.js  // **you can get this file from github or npm install requirejs**` <br>
     `TestEmployeeData.html`
 
+Now when you run this `npm install requirejs` command it will create one folder name as node modules inside your folder and inside this folder require folder there is one file `require.js ` which you have to add in your folder.
+
 Now create `main.js`  and following code
 `define(function (require) {`
     `var test = require("./test");  # here you will pass file name `
