@@ -34,10 +34,10 @@ To test it using require.js, you need to create a file called main.js, which has
 The folder structure of Module Files are
 
 `12-Modules/`
-    `employee.js`
-    `employeedata.js`
-    `main.js`
-    `require.js  // **you can get this file from github or npm install requirejs**`
+    `employee.js`<br>
+    `employeedata.js` <br>
+    `main.js` <br>
+    `require.js  // **you can get this file from github or npm install requirejs**` <br>
     `TestEmployeeData.html`
 
 Now create `main.js`  and following code
