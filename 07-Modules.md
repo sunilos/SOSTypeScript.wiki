@@ -1,5 +1,5 @@
 **Note:** When you are using export = to export your module, the import has to use require("file path of module-name") to import it.
-# Creating Class using the export module and name this file as like a test.ts
+** Creating Class using the export module and name this file as like a test.ts**
 
 class ClassName{
  Name: string;
@@ -12,7 +12,7 @@ class ClassName{
 
 export = ClassName;
 
-# Creating another file test1.ts in which you import module from previous file test.ts like as and in require function you will pass the file name like as
+** Creating another file test1.ts in which you import module from previous file test.ts like as and in require function you will pass the file name like as**
 
 import ClassName = require("./test");
 let a = new className("Ram Kapoor");
