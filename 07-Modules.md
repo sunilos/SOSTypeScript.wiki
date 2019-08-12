@@ -48,13 +48,13 @@ Now create `main.js`  and following code
 
 Next is to create an HTML file name as a `test.html` where you want to the output to show in Browser 
 
-`<!DOCTYPE html>			`
- `<html>			`
- `<head>			`
-     `<title>Typescript Module Example</title>			`
-     `<script data-main="main" src="require.js"></script>			`
- `</head>			`
- `<body>			`
+`<!DOCTYPE html><br>			`
+ `<html><br>			`
+ `<head><br>			`
+     `<title>Typescript Module Example</title>	<br>		`
+     `<script data-main="main" src="require.js"></script>	<br>		`
+ `</head><br>			`
+ `<body><br>			`
     		
-`</body>			`
- `</html>`
+`</body><br>			`
+ `</html>`<br>
