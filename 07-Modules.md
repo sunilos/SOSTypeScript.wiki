@@ -1,7 +1,7 @@
 **Note:** When you are using export = to export your module, the import has to use require("file path of module-name") to import it.
 Creating Class using the export module and name this file as like a test.ts**
 
-class ClassName{
+`class ClassName{`
 ` Name: string;`
     `constructor(name: string) {`
         `this.Name = name;`
@@ -48,13 +48,13 @@ Now create `main.js`  and following code
 
 Next is to create an HTML file name as a `test.html` where you want to the output to show in Browser 
 
-1. <!DOCTYPE html>			
-1. <html>			
-1. <head>			
-1.     <title>Typescript Module Example</title>			
-1.     <script data-main="main" src="require.js"></script>			
-1. </head>			
-1. <body>			
-1.    		
-1. </body>			
-1. </html>
+`<!DOCTYPE html>			`
+ `<html>			`
+ `<head>			`
+     `<title>Typescript Module Example</title>			`
+     `<script data-main="main" src="require.js"></script>			`
+ `</head>			`
+ `<body>			`
+    		
+`</body>			`
+ `</html>`
